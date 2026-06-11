@@ -1,6 +1,6 @@
 # Shin Pokémon Red (JP), & Blue (JP), & Green
 
-This is an Indonesian translation of Pokémon Red, Green & Blue Version based on the pret decompilation and Jojobear13 romhack.
+This is an Indonesian translation of Pokémon Red, Green & Blue based on the pret decompilation and Jojobear13 romhack.
 
 This focuses only on translating the "lite" version.
 
