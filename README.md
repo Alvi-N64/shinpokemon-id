@@ -12,16 +12,6 @@ This focuses only on translating the "lite" version.
 -----------
 
 
-***Includes Pokemon Green and Japanese Red!***
-- The compiler primarily builds the graphics and cerulean cave layout back to the original japanese release.
-- Informasi Pokedex mengadaptasi teks versi Green (jepang).
-- Pokedex memakai metric.
-
-***Includes Japanese Blue!***
-- Primarily builds the lists for encounters, trades, and prizes that were in the never-localized japanese release.
-- Pokedex uses metric units.
-- Other minor graphical adjustments.
-
 ***Updating Your Save File***
 Deactivate all special options and NPC toggles in the old save if it's from an earlier patch.  
 When loading an old save file with the latest patch, the player is automatically warped to Pallet Town.  
