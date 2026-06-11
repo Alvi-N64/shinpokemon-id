@@ -5,10 +5,10 @@ This is an Indonesian translation of Pokémon Red, Green & Blue Version based on
 This focuses only on translating the "lite" version.
 
 
-# Mengapa memakai Rom Hack ini sebagai basis terjemahan Gen 1 ?
-• Karena mengadaptasi dari versi jepangnya Red, Green, & Blue.
-• Beberapa perbaikan bug.
-• Dan pastinya memakai Metric dalam mengukur Pokémon dalam Pokedéx.
+**Mengapa memakai Rom Hack ini sebagai basis terjemahan Gen 1 ?**
+- Karena mengadaptasi dari versi jepangnya Red, Green, & Blue.
+- Beberapa perbaikan bug.
+- Dan pastinya memakai Metric dalam mengukur Pokémon dalam Pokedéx.
 
 
 
