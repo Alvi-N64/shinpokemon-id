@@ -1,27 +1,21 @@
-# Shin Pokémon Red, Blue, Green, Red-JP, & Blue-JP
+# Shin Pokémon Red (JP), & Blue (JP), & Green
 
-Version 1.25.0
+This is an Indonesian translation of Pokémon Red, Green & Blue Version based on the pret decompilation and Jojobear13 romhack.
 
-Future bugfixes here will be eventually migrated to the Shin Pokemon master branch
+This focuses only on translating the "lite" version.
 
-#Patch Info  
------------
-BPS patches are provided for entry into your preferred emulator, patching tool, or other accessory that supports the BPS format. 
-Download and enter a patch which corresponds to the ROM of which you own a lawful copy.  
-- **Red patches (Shin Pokemon Red, Red_origback, and Red-JP) are intended for USA Red.**
-  - File/ROM SHA-1: EA9BCAE617FDF159B045185467AE58B2E4A48B9A
-  - File/ROM CRC32: 9F7FDD53
-- **All other patches (Blues and Greens) are intended for USA Blue.**
-  - File/ROM SHA-1: D7037C83E1AE5B39BDE3C30787637BA1D4C48CE2
-  - File/ROM CRC32: D6DA8A1A
-- The "_origback" patches are alternatives that keep the original back sprites. 
 
-Note: The BPS format looks for a matching SHA-1 or CRC32 ROM checksum such that it will not allow you to patch over an incorrect or corrupted ROM file. If you are having patching problems, verify your ROM file has the correct checksum using an online tool such as the one found at https://www.toolsley.com/crcmulti.html
+# Mengapa memakai Rom Hack ini sebagai basis terjemahan Gen 1 ?
+• Karena mengadaptasi dari versi jepangnya Red, Green, & Blue.
+• Beberapa perbaikan bug.
+• Dan pastinya memakai Metric dalam mengukur Pokémon dalam Pokedéx.
+
+
 
 ***Includes Pokemon Green and Japanese Red!***
 - The compiler primarily builds the graphics and cerulean cave layout back to the original japanese release.
-- Pokedex entries adapt the original Green version text that was translated in Fire Red.
-- Pokedex uses metric units.
+- Informasi Pokedex mengadaptasi teks versi Green (jepang).
+- Pokedex memakai metric.
 
 ***Includes Japanese Blue!***
 - Primarily builds the lists for encounters, trades, and prizes that were in the never-localized japanese release.
@@ -82,18 +76,6 @@ To fix this, you must use the Softlock Warp detailed below to teleport back to P
   - Using Shin Pokemon Green in place of the ID for the Virtual Console Pokémon Green does not work since it is based on a USA retail Blue version
 
 
-#Changelog From the Last Full Release
------------
-**Note: Changelogs may contain spoilers**  
-[View the Consolidated Changelog Document from 1.23 to 1.24.0](/patches_and_info/changelog_from_v1.23.md)  
-[View the Consolidated Changelog Document from 1.24.0 to 1.25.0](/patches_and_info/changelog_from_v1.24.md)  
-
-Dev updates - These are very small "stealth patches" that address bugs so minor or narrow that they do not call for a new revision.
-- 3/18/2026 - Made minor adjustments to the way AI uses items in battle and made the AI slightly more aggressive
-- 3/12/2026 - Prevent the GBC's double-speed CPU mode from corrupting data when linked to the Gen-2 time capsule
-- 1/6/2026 - Fixed text box border not disappearing fully on party menu in battle and slightly improved in-battle "poof" on forgetting a move
-- 10/26/2025 - Oak's parcel now removed from bag via RemoveItemByID, fixing potential for item to not be removed in some cases
-
 v1.25.0
 - The overworld Cut SFX now syncs up better with the animation
 - Audio Bank 4 from Yellow has been implemented to allow for more music constants
@@ -132,6 +114,7 @@ v1.25.0
 - Fixed text error in Vermilion gym referencing the bird type instead of flying type
 - Some hidden Game Corner coins can now be accessed when they previously were not.
 - The menu for field moves can now support up to five field moves for developer purposes.
+
 
 
 #Bugfixes
@@ -757,6 +740,7 @@ v1.25.0
 
 #Credits / Special Thanks
 --------------------------
+- Jojobear13
 - Jojobear13's wife, for copywriting and voicework
 - The Pret team for the pokered and pokeyellow disassemblies and all the code comments that came with them
 - MoriyaFaith's pokejp project for green version assets and code referencing
